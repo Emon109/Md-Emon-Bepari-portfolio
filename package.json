@@ -1,0 +1,30 @@
+
+{
+  "homepage": "https://Emon109.github.io",
+  "name": "react-portfolio-with-pics",
+  "version": "0.1.0",
+  "private": true,
+  // "scripts": {
+  //   "start": "vite",
+  //   "dev": "vite",
+  //   "build": "vite build",
+  //   "preview": "vite preview"
+  // },
+  "scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+},
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "^7.11.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "gh-pages": "^6.3.0",
+    "vite": "latest"
+  }
+
+}

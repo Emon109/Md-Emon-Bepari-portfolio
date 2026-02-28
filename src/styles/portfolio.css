@@ -1,0 +1,119 @@
+
+body {
+  background-color: #015761;
+}
+
+
+header h1{
+   text-align: center;
+  color: rgb(13, 204, 77);
+}
+
+
+
+img[alt^="p"] {
+  width: 100px;
+  max-width: 100px;
+  border-radius: 12px;
+}
+
+
+
+div[style*="display: flex"] img {
+  margin-right: 10px;
+}
+
+
+.all_project {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 120px;
+  flex-wrap: wrap;
+}
+
+.project_card{
+  border: 1px solid black;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+.project_card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.project_card img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  transition: 0.5s ease;
+}
+
+.project_card:hover img {
+  transform: scale(1.08);
+}
+
+.project_card::after {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project_card::after {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.project_card::after{
+  opacity: 1;
+}
+
+.all_project span {
+  color: palegreen;
+   font-weight: bold;
+}
+
+.lang{
+  color: white;
+}
+@media (max-width: 992px) {
+  .all_project {
+    margin-top: 80px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .all_project {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+  }
+
+  .project_1,
+  .project_2,
+  .project_3 {
+    width: 90%;
+  }
+}
